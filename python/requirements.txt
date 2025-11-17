@@ -1,0 +1,14 @@
+# Apify Client
+apify-client==2.3.0
+
+# MongoDB
+pymongo==4.6.1
+
+# NLP and Sentiment Analysis
+transformers==4.46.3
+torch==2.5.1
+sentencepiece==0.2.0
+
+# Utilities
+python-dotenv==1.1.0
+requests==2.32.3
